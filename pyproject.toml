@@ -10,16 +10,16 @@ license-files = ["LICENSE"]
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi>=0.165.0",
+    "fastapi>=0.165.2",
     "uvicorn[standard]>=0.54.0",
     "pydantic>=2.14.4",
-    "pydantic-settings>=2.16.3",  # GHSA-4xgf-cpjx-pc3j fixed in 2.14.2
+    "pydantic-settings>=2.16.4",  # GHSA-4xgf-cpjx-pc3j fixed in 2.14.2
     "minio>=7.2.9",
     "python-multipart>=0.0.33",
     "clamd>=1.0.2",
     "urllib3>=2.8.0",
     "werkzeug>=3.1.9",
-    "cachetools>=8.0.3",
+    "cachetools>=8.0.5",
     "cryptography>=50.0.2",
     "httpx>=0.29.0",
 ]
@@ -29,7 +29,7 @@ packages = ["src"]
 
 [project.optional-dependencies]
 contract = [
-    "schemathesis>=4.34.4",
+    "schemathesis>=4.35.0",
 ]
 dev = [
     "pytest>=9.2.0",
