@@ -20,7 +20,7 @@ dependencies = [
     "urllib3>=2.8.0",
     "werkzeug>=3.1.9",
     "cachetools>=8.0.5",
-    "cryptography>=50.0.2",
+    "cryptography>=51.0.1",
     "httpx>=0.29.0",
 ]
 
